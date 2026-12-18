@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "15567675743",
+    "project_id": "alpha-battle-e5c87",
+    "storage_bucket": "alpha-battle-e5c87.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:15567675743:android:02828898d65c0cd2c116ea",
+        "android_client_info": {
+          "package_name": "com.alphabattle.tournament"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDK8tC2O3Wfxfou8054oOkn8WilcIbdTX0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
